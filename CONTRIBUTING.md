@@ -1,26 +1,40 @@
-# Contribution guidelines
+# Contributing to Awesome MCP Clients
 
-Thanks for helping keep this list useful. Please read before opening a pull request.
+A useful entry answers one question. What can developers and MCP users accomplish with it?
 
-## Adding an entry
+## Selection criteria
 
-1. Add one line to the best-fitting category, in alphabetical order.
-2. Use this format: `- [Name](https://example.com) - Short, factual description ending with a period.`
-3. One entry per pull request, with the tool's link in the PR description.
+- **Fit.** Document an MCP client connection or client implementation. A server alone does not qualify.
+- **Availability.** Readers can use, download or purchase the product or resource today. Paid and enterprise products qualify when public documentation explains the feature. We skip waitlists, discontinued projects and sales forms without supporting material.
+- **Evidence.** Link to the official documentation, maintained repository, demo or product page that demonstrates the claim. Check for a rename, shutdown or archived repository. Hold a submission when sources conflict.
+- **Distinct use.** Explain what sets the tool apart, such as its target platform, inputs or output. Choose one primary category per product. Separately installable or independently usable products from the same vendor can qualify.
+- **Independence.** Disclose your relationship to the tool in your submission. The same checks apply to StackIndex products, which carry a “by StackIndex” disclosure. There is no minimum star count or requirement for a free plan.
 
-## What gets accepted
+## Finding and checking candidates
 
-- The tool is live, working and publicly reachable.
-- The description says what it does, in plain words, without marketing language.
-- No duplicates, no dead links, no affiliate or tracking parameters.
-- Tools made by the maintainers are marked "(by StackIndex)" in the list.
+| Starting point | What to look for |
+| --- | --- |
+| [MCP clients](https://github.com/topics/mcp-client) | Find client setup instructions, supported transports and configuration examples. |
+| Official documentation and release notes | Confirm the specific feature and check for renames, access restrictions or retirement notices. |
 
-## What gets declined
+Use these sources for discovery. Verify the specific feature against the publisher’s own material before listing it. A successful link check only establishes that a URL responded.
 
-- Pages that only exist to collect emails or sell something unrelated.
-- Tools that are abandoned or have no working demo or docs.
-- Entries that don't fit the topic of this list.
+## Submitting a change
+
+1. Search for the tool and its previous names. Choose the section that matches the main task in its quickstart.
+2. Add one product per pull request in alphabetical order. Use a clean HTTPS link with no affiliate codes, redirects through shorteners or tracking parameters.
+3. Write one factual sentence about the task and the result. Avoid rankings, slogans and unsupported claims.
+
+```markdown
+- [Tool name](https://example.com) - Connects a desktop chat session to a local MCP server over standard input and output.
+```
+
+Include your evidence link and the date you checked it in the pull request. You can also [suggest a tool](https://github.com/stackindex/awesome-mcp-clients/issues/new?template=suggest-a-tool.md) or report a broken link in an issue.
+
+Automated checks cover formatting, duplicates, ordering and links. The maintainer reviews submissions and decides whether to merge. Approval can be required again when the proposed changes are updated.
 
 ## Sponsorship
 
-Sponsored placements, if any, are labelled "Ad" and kept apart from the editorial list.
+We offer one short placement above the category index for products relevant to developers and MCP users. Each paid placement starts with **Ad** and includes a product name, a direct link and one factual sentence. We review the destination and claims before accepting a placement. Payment covers the placement only. Editorial inclusion and ordering remain independent.
+
+[Ask about availability](https://github.com/stackindex/awesome-mcp-clients/issues/new?template=sponsorship.yml) with a public product URL and preferred dates. GitHub issues are public. Keep pricing negotiations, billing information and private contact details out of the issue.
