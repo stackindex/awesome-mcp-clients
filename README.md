@@ -50,6 +50,7 @@ Entries appear once, alphabetically within their main workflow. [How we select t
 - [GitHub Copilot CLI](https://github.com/github/copilot-cli) - Includes a GitHub MCP integration and supports adding custom servers for other tools.
 - [goose](https://github.com/aaif-goose/goose) - Uses MCP extensions to make external tools and data available to terminal and desktop sessions.
 - [Kimi Code CLI](https://github.com/MoonshotAI/kimi-code) - Adds and edits MCP server configurations through a conversation in the terminal.
+- [MartLLM](https://github.com/AL-Global-Org/martllm-claude-plugin) - Installs as a Claude Code plugin and lets the agent price a model call before it runs.
 - [OpenCode](https://opencode.ai/docs/mcp-servers/) - Loads tools, resources and prompts from local and remote MCP servers.
 - [Qwen Code](https://github.com/QwenLM/qwen-code) - Gives its coding agent MCP tools alongside built-in skills and subagents.
 
